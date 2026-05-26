@@ -84,7 +84,7 @@ Los skills consultan estos archivos automáticamente — el usuario no necesita 
 | `references/frameworks-detalle.md` | Guías paso a paso de frameworks de ideación |
 | `references/ejemplos-producto.md` | Ejemplos reales de sesiones de brainstorming |
 | `references/structure.md` | Estructura y criterios de severidad para bugs |
-| `references/notion-integration.md` | Configuración de la integración con Notion |
+| `references/notion-integration.md` | Configuración de la integración con Notion (crear localmente — ver README) |
 
 ---
 
@@ -95,5 +95,5 @@ Los skills consultan estos archivos automáticamente — el usuario no necesita 
 - ✅ Skills de incidencias: `bug-reporter`
 - ✅ Configuración: `create_company_context`, `update_context`
 - ⚠️ Pendiente: `references/company-context.md` — correr `/create_company_context` para generarlo
-- ⚠️ Pendiente: `references/notion-integration.md` — completar `DATABASE_ID` para activar la integración con Notion
+- ⚠️ Pendiente: crear `references/notion-integration.md` localmente para activar la integración con Notion (ver README)
 - 🔜 Próximas skills: `user_interview`, `feedback_synthesis`, `decision_doc`

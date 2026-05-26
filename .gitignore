@@ -1,2 +1,5 @@
 # Contexto de empresa — cada equipo genera el suyo con /create_company_context
 references/company-context.md
+
+# Configuración de integraciones — cada equipo configura la suya
+references/notion-integration.md

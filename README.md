@@ -131,13 +131,21 @@ pm_skills/
 
 ## Configurar la integración con Notion (opcional)
 
-El skill `/bug-reporter` puede crear páginas en Notion automáticamente. Para activarlo:
+El skill `/bug-reporter` puede crear páginas en Notion automáticamente. Para activarlo, crea el archivo `references/notion-integration.md` localmente (no se incluye en el repositorio) con la siguiente estructura:
 
-1. Abre `references/notion-integration.md`
-2. Completa el campo `DATABASE_ID` con el ID de tu base de datos de bugs en Notion
-3. Verifica que los valores de las propiedades Select coincidan con los configurados en tu base de datos
+```markdown
+# Integración con Notion — Bug Reporter
 
-Sin esta configuración, el skill igual funciona y entrega el reporte en formato Markdown para subirlo manualmente.
+## Configuración
+DATABASE_ID: [ID de tu base de datos de bugs en Notion]
+
+## Mapeo de campos
+[Ver estructura en references/structure.md]
+```
+
+Completa el `DATABASE_ID` con el ID de tu base de datos en Notion y verifica que los valores de las propiedades Select coincidan con los configurados en tu base de datos.
+
+Sin este archivo, el skill igual funciona y entrega el reporte en formato Markdown para subirlo manualmente.
 
 ---
 
