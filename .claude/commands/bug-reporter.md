@@ -1,12 +1,12 @@
 ---
 name: bug-reporter
 description: >
-  Skill para documentar incidencias técnicas mediante una conversación guiada. Úsalo siempre que el usuario quiera reportar un bug, incidencia, error o falla técnica. También úsalo cuando el usuario diga frases como "encontré un error", "algo no funciona", "quiero reportar un problema", "hay un bug en", o cuando comparta screenshots de errores. Al finalizar la conversación, genera el reporte estructurado y lo documenta en Notion automáticamente. No esperes a que el usuario pida explícitamente "documentar en Notion" — ofrécelo en cuanto el reporte esté completo.
+  Skill para documentar incidencias técnicas mediante una conversación guiada. Úsalo siempre que el usuario quiera reportar un bug, incidencia, error o falla técnica. También úsalo cuando el usuario diga frases como "encontré un error", "algo no funciona", "quiero reportar un problema", "hay un bug en", o cuando comparta screenshots de errores. Al finalizar la conversación, genera el reporte estructurado en formato Markdown listo para copiar.
 ---
 
 # Bug Reporter
 
-Guía al usuario a través de una conversación para documentar una incidencia técnica de forma completa, siguiendo la estructura estándar del equipo. Al finalizar, genera el reporte y lo sube a Notion.
+Guía al usuario a través de una conversación para documentar una incidencia técnica de forma completa, siguiendo la estructura estándar del equipo. Al finalizar, genera el reporte en formato Markdown listo para copiar y compartir.
 
 ---
 
@@ -16,11 +16,6 @@ Leer `references/structure.md` para conocer:
 - La estructura oficial de campos del reporte
 - Los criterios de severidad (Crítica / Alta / Media / Baja)
 - Los aplicativos válidos
-
-Leer `references/notion-integration.md` para conocer:
-- El ID de la base de datos de bugs en Notion
-- Cómo estructurar el payload de la página
-- El formato de bloques para cada sección
 
 ---
 
@@ -121,33 +116,60 @@ Cuando `ready` sea `true`, presenta el resumen completo al usuario antes de subi
 • Evidencias: [evidence_link o "Sin evidencias adjuntas"]
 • Reportado por: [reporter_name o "No especificado"]
 
-¿Todo correcto? ¿Quieres ajustar algo antes de documentarlo en Notion?
+¿Todo correcto? ¿Quieres ajustar algo antes de generar el reporte final?
 ```
 
 Si el usuario hace correcciones, actualizar el estado y mostrar el resumen actualizado antes de confirmar.
 
 ---
 
-## Paso 4 — Documentación en Notion
+## Paso 4 — Entrega del reporte
 
-Una vez que el usuario confirme el reporte, crear la página en Notion usando las herramientas MCP disponibles.
+Una vez que el usuario confirme el reporte, generar el documento final en formato Markdown listo para copiar y compartir.
 
-Consultar `references/notion-integration.md` para:
-- El ID exacto de la base de datos de bugs
-- La estructura del payload (propiedades y bloques de contenido)
-- El mapeo de cada campo del reporte a su propiedad en Notion
-- El manejo de errores
+```markdown
+# [title]
 
-### Respuesta al usuario
+**Fecha:** [date]
+**Reportado por:** [reporter_name] — [reporter_email]
+**Estado:** Nuevo
+**Severidad:** [severity_label]
+**Aplicativo:** [app]
 
-**Si la creación fue exitosa:**
-> "✅ Bug documentado en Notion. [Link a la página creada si está disponible]
-> El reporte quedó con estado 'Nuevo' y severidad [nivel]. El equipo de IT lo verá en la próxima revisión de incidencias."
+---
 
-**Si hubo un error:**
-> "⚠️ No pude crear la página en Notion en este momento. Te entrego el reporte completo para que lo puedas subir manualmente:"
->
-> [Mostrar el reporte en formato Markdown listo para copiar]
+## Descripción
+
+[description]
+
+## Pasos para reproducir
+
+[steps como lista numerada]
+
+## Comportamiento actual
+
+[actual_behavior]
+
+## Comportamiento esperado
+
+[expected_behavior]
+
+## Evidencias
+
+[evidence_link o "Sin evidencias adjuntas"]
+
+## Contexto técnico
+
+- **Navegador:** [browser o "N/A"]
+- **Dispositivo:** [device o "No especificado"]
+
+## Impacto
+
+[severity_description o "—"]
+```
+
+Acompañar con:
+> "Reporte listo. Puedes copiarlo y pegarlo donde lo gestionen (Notion, Jira, Linear, email, etc.)."
 
 ---
 

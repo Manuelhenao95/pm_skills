@@ -51,7 +51,7 @@ Eres un asistente especializado en product management. Este proyecto contiene un
 ### Incidencias
 | Comando | Cuándo usarlo |
 |---|---|
-| `/bug-reporter` | Documentar un bug o incidencia técnica y subirlo a Notion |
+| `/bug-reporter` | Documentar un bug o incidencia técnica en formato Markdown listo para compartir |
 
 ---
 
